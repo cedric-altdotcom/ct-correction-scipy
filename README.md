@@ -7,7 +7,7 @@ source data. It follows the same calibration/application split as
 `ct-correction-Luethi`: the long calibration step writes a dense lookup table,
 and later scans can be corrected quickly from that lookup.
 
-I also want to address that scipy,interpolate,Rbf is an old function that has been
+I also want to address that scipy.interpolate.Rbf is an old function that has been
 replaced by scipy.interpolate.RbfInterpolate, which might be better for scalability.
 
 ## SciPy functions used
